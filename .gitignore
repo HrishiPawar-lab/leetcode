@@ -1,0 +1,32 @@
+# Editors and operating systems
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.swp
+*~
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# JavaScript and TypeScript
+node_modules/
+dist/
+coverage/
+
+# Java, C, and C++ build output
+*.class
+*.o
+*.obj
+*.exe
+*.out
+build/
+
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
